@@ -1,0 +1,13 @@
+order_id,customer_id,date,region,product,quantity,revenue,transaction_type,revenue_quality
+O-201,C-01,2/2/2026,Lagos,Notebook,2,10000,Sale,Recorded
+O-202,C-02,2/4/2026,Abuja,Pen Pack,3,6000,Sale,Recorded
+O-203,C-03,2/7/2026,Lagos,Desk Lamp,1,15000,Sale,Recorded
+O-204,C-04,2/10/2026,Ibadan,Notebook,4,20000,Sale,Recorded
+O-205,C-01,2/12/2026,Lagos,Pen Pack,5,10000,Sale,Recorded
+O-206,C-02,2/15/2026,Abuja,Desk Lamp,1,Null,Sale,Missing
+O-207,C-05,2/18/2026,Ibadan,Notebook,-1,-5000,Refund,Recorded
+O-208,C-03,2/21/2026,Lagos,Desk Lamp,2,30000,Sale,Recorded
+O-209,C-06,2/24/2026,Abuja,Notebook,1,5000,Sale,Recorded
+O-210,C-04,3/2/2026,Ibadan,Pen Pack,4,8000,Sale,Recorded
+O-211,C-05,3/5/2026,Lagos,Notebook,3,15000,Sale,Recorded
+O-212,C-06,3/8/2026,Abuja,Desk Lamp,1,15000,Sale,Recorded

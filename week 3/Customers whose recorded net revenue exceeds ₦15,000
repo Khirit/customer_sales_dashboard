@@ -1,0 +1,5 @@
+"customer_id","customer_name","segment","recorded_net_revenue_ngn","missing_revenue_count","completeness_flag"
+"C-03","Chioma Retail","Individual","45000.00","0","Complete"
+"C-04","Dara Office Supplies","Small Business","28000.00","0","Complete"
+"C-06","Farida Enterprises","Small Business","20000.00","0","Complete"
+"C-01","Ada Stores","Small Business","20000.00","0","Complete"

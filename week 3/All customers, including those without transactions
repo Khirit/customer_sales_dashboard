@@ -1,0 +1,8 @@
+"customer_id","customer_name","segment","order_count","recorded_net_revenue_ngn","missing_revenue_count","completeness_flag"
+"C-01","Ada Stores","Small Business","2","20000.00","0","Complete"
+"C-02","Bello Ventures","Small Business","2","6000.00","1","Incomplete (unknown revenue)"
+"C-03","Chioma Retail","Individual","2","45000.00","0","Complete"
+"C-04","Dara Office Supplies","Small Business","2","28000.00","0","Complete"
+"C-05","Emeka Services","Individual","2","10000.00","0","Complete"
+"C-06","Farida Enterprises","Small Business","2","20000.00","0","Complete"
+"C-07","Grace Trading","Individual","0","0","0","No transactions"
